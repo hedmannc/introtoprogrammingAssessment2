@@ -38,7 +38,6 @@
 
 }
 
-<<<<<<< Updated upstream
 .banner-con{
     background-image: url("images/hero.jpg");
     height: 400px;
@@ -73,7 +72,6 @@ body{
     display: block;
 }
 
-=======
 .card{
     max-width: 300px;
 
@@ -93,4 +91,3 @@ body{
 #reasons{
     font-weight: bold;
 }
->>>>>>> Stashed changes
