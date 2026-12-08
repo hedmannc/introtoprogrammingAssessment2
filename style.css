@@ -38,6 +38,7 @@
 
 }
 
+<<<<<<< Updated upstream
 .banner-con{
     background-image: url("images/hero.jpg");
     height: 400px;
@@ -72,3 +73,24 @@ body{
     display: block;
 }
 
+=======
+.card{
+    max-width: 300px;
+
+}
+
+.card-deck {
+    padding-top: 80px;
+}
+.reasonicon{
+    width: 50px;
+    height:50px;
+    margin-left: 80%;
+    margin-top: 15%;
+    
+}
+
+#reasons{
+    font-weight: bold;
+}
+>>>>>>> Stashed changes
